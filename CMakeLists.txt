@@ -52,7 +52,7 @@ add_darling_executable(zsh
 	zsh/Src/subst.c
 	zsh/Src/text.c
 	zsh/Src/utils.c
-	zsh/Src/watch.c
+	zsh/Src/Modules/watch.c
 	zsh/Src/main.c
 )
 
