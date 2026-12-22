@@ -13,6 +13,8 @@ static int recurse_donothing _((UNUSED(char*arg),UNUSED(char*rp),UNUSED(struct s
 static int rm_leaf _((char*arg,char*rp,struct stat const*sp,void*magic));
 static int rm_dirpost _((char*arg,char*rp,UNUSED(struct stat const*sp),void*magic));
 static int bin_rm _((char*nam,char**args,Options ops,UNUSED(int func)));
+static int chmod_dochmod _((char*arg,char*rp,UNUSED(struct stat const*sp),void*magic));
+static int bin_chmod _((char*nam,char**args,Options ops,UNUSED(int func)));
 static int chown_dochown _((char*arg,char*rp,UNUSED(struct stat const*sp),void*magic));
 static int chown_dolchown _((char*arg,char*rp,UNUSED(struct stat const*sp),void*magic));
 static unsigned long getnumeric _((char*p,int*errp));

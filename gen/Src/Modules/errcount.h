@@ -1,1 +1,1 @@
-#define ERRCOUNT	106
+#define ERRCOUNT	107

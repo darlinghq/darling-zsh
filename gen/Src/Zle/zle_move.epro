@@ -8,7 +8,7 @@ extern mod_import_function void inccs _((void));
 extern mod_import_function void deccs _((void));
 extern mod_import_function void incpos _((int*pos));
 extern mod_import_function void decpos _((int*pos));
-extern char*backwardmetafiedchar _((char*start,char*endptr,convchar_t*retchr));
+extern mod_import_function char*backwardmetafiedchar _((char*start,char*endptr,convchar_t*retchr));
 extern int beginningofline _((char**args));
 extern int endofline _((char**args));
 extern int beginningoflinehist _((char**args));

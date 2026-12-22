@@ -1,6 +1,5 @@
 /* Generated automatically */
 static void addpath _((char*s,int l));
-static int statfullpath _((const char*s,struct stat*st,int l));
 static void insert _((char*s,int checked));
 static void scanner _((Complist q,int shortcircuit));
 static Complist parsecomplist _((char*instr));

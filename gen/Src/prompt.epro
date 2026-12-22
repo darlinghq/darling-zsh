@@ -13,7 +13,7 @@ extern mod_import_function void countprompt _((char*str,int*wp,int*hp,int overf)
 extern void cmdpush _((int cmdtok));
 extern void cmdpop _((void));
 extern mod_import_function zattr match_colour _((const char**teststrp,int is_fg,int colour));
-extern mod_import_function void match_highlight _((const char*teststr,zattr*on_var));
+extern mod_import_function const char*match_highlight _((const char*teststr,zattr*on_var));
 extern mod_import_function int output_highlight _((zattr atr,char*buf));
 extern void set_default_colour_sequences _((void));
 extern mod_import_function void allocate_colour_buffer _((void));

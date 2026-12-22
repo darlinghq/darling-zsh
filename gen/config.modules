@@ -51,6 +51,7 @@ name=zsh/system modfile=Src/Modules/system.mdd link=dynamic auto=yes load=no
 name=zsh/net/tcp modfile=Src/Modules/tcp.mdd link=dynamic auto=yes load=no functions=Functions/TCP/*
 name=zsh/termcap modfile=Src/Modules/termcap.mdd link=dynamic auto=yes load=yes
 name=zsh/terminfo modfile=Src/Modules/terminfo.mdd link=dynamic auto=yes load=yes
+name=zsh/watch modfile=Src/Modules/watch.mdd link=dynamic auto=yes load=yes
 name=zsh/zftp modfile=Src/Modules/zftp.mdd link=dynamic auto=yes load=no functions=Functions/Zftp/*
 name=zsh/zprof modfile=Src/Modules/zprof.mdd link=dynamic auto=yes load=no
 name=zsh/zpty modfile=Src/Modules/zpty.mdd link=dynamic auto=yes load=no

@@ -40,10 +40,10 @@ extern mod_import_function ZLE_INT_T getfullchar _((int do_keytmout));
 #ifdef MULTIBYTE_SUPPORT
 extern mod_import_function ZLE_INT_T getrestchar _((int inchar,char*outstr,int*outcount));
 #endif
-extern void redrawhook _((void));
+extern mod_import_function void redrawhook _((void));
 extern void zlecore _((void));
 extern char*zleread _((char**lp,char**rp,int flags,int context,char*init,char*finish));
-extern int execzlefunc _((Thingy func,char**args,int set_bindk));
+extern int execzlefunc _((Thingy func,char**args,int set_bindk,int set_lbindk));
 extern mod_import_variable char*varedarg;
 extern int describekeybriefly _((UNUSED(char**args)));
 extern int whereis _((UNUSED(char**args)));

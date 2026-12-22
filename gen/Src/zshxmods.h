@@ -18,6 +18,9 @@
 # define UNLINKED_XMOD_zshQsterminfo 1
 #endif
 #ifdef DYNAMIC
+# define UNLINKED_XMOD_zshQswatch 1
+#endif
+#ifdef DYNAMIC
 # define UNLINKED_XMOD_zshQszutil 1
 #endif
 #ifdef DYNAMIC

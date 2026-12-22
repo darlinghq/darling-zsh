@@ -12,7 +12,7 @@ static int fcsubs _((char**sp,struct asgment*sub));
 static int fclist _((FILE*f,Options ops,zlong first,zlong last,struct asgment*subs,Patprog pprog,int is_command));
 static int fcedit _((char*ename,char*fn));
 static Asgment getasg _((char***argvp,LinkList assigns));
-static Param typeset_single _((char*cname,char*pname,Param pm,UNUSED(int func),int on,int off,int roff,Asgment asg,Param altpm,Options ops,int joinchar));
+static Param typeset_single _((char*cname,char*pname,Param pm,int func,int on,int off,int roff,Asgment asg,Param altpm,Options ops,int joinchar));
 static int check_autoload _((Shfunc shf,char*name,Options ops,int func));
 static void checkjobs _((void));
 static int zread _((int izle,int*readchar,long izle_timeout));

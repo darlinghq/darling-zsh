@@ -1,4 +1,9 @@
 /* Generated automatically */
+static void set_resinfo _((void));
+static void free_resinfo _((void));
+static int find_resource _((char c));
+static void printrlim _((rlim_t val,const char*unit));
+static rlim_t zstrtorlimt _((const char*s,char**t,int base));
 static void showlimitvalue _((int lim,rlim_t val));
 static int showlimits _((char*nam,int hard,int lim));
 static int printulimit _((char*nam,int lim,int hard,int head));

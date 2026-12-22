@@ -58,15 +58,10 @@
 /* Undefine if you don't want local features. By default this is defined. */
 #define CONFIG_LOCALE 1
 
-/* Define to one of `_getb67', `GETB67', `getb67' for Cray-2 and Cray-YMP
-   systems. This function is required for `alloca.c' support on those systems.
-   */
-/* #undef CRAY_STACKSEG_END */
-
 /* Define to a custom value for the ZSH_PATCHLEVEL parameter */
 /* #undef CUSTOM_PATCHLEVEL */
 
-/* Define to 1 if using `alloca.c'. */
+/* Define to 1 if using 'alloca.c'. */
 /* #undef C_ALLOCA */
 
 /* Define to 1 if you want to debug zsh. */
@@ -110,30 +105,48 @@
    undefined, don't source anything */
 #define GLOBAL_ZLOGIN "/etc/zlogin"
 
+/* Managed Configuration version of GLOBAL_ZLOGIN */
+#define MANAGED_GLOBAL_ZLOGIN "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/zlogin"
+
 /* The global file to source whenever zsh was run as a login shell. This is
    sourced right before exiting. If undefined, don't source anything. */
 #define GLOBAL_ZLOGOUT "/etc/zlogout"
+
+/* Managed Configuration version of GLOBAL_ZLOGOUT */
+#define MANAGED_GLOBAL_ZLOGOUT "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/zlogout"
 
 /* The global file to source whenever zsh is run as a login shell, before
    zshrc is read; if undefined, don't source anything. */
 #define GLOBAL_ZPROFILE "/etc/zprofile"
 
+/* Managed Configuration version of GLOBAL_ZPROFILE */
+#define MANAGED_GLOBAL_ZPROFILE "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/zprofile"
+
 /* The global file to source absolutely first whenever zsh is run; if
    undefined, don't source anything. */
 #define GLOBAL_ZSHENV "/etc/zshenv"
+
+/* Managed Configuration version of GLOBAL_ZSHENV */
+#define MANAGED_GLOBAL_ZSHENV "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/zshenv"
 
 /* The global file to source whenever zsh is run; if undefined, don't source
    anything */
 #define GLOBAL_ZSHRC "/etc/zshrc"
 
+/* Managed Configuration version of GLOBAL_ZSHRC */
+#define MANAGED_GLOBAL_ZSHRC "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/zshrc"
+
+/* Managed Configuration versions of profile and suid_profile */
+#define MANAGED_EMULATE_PROFILE "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/profile"
+#define MANAGED_EMULATE_SUID_PROFILE "/private/var/db/ManagedConfigurationFiles/com.apple.zsh/etc/suid_profile"
+
 /* Define if TIOCGWINSZ is defined in sys/ioctl.h but not in termios.h. */
 /* #undef GWINSZ_IN_SYS_IOCTL */
 
-/* Define to 1 if you have `alloca', as a function or macro. */
+/* Define to 1 if you have 'alloca', as a function or macro. */
 #define HAVE_ALLOCA 1
 
-/* Define to 1 if you have <alloca.h> and it should be used (not on Ultrix).
-   */
+/* Define to 1 if <alloca.h> works. */
 #define HAVE_ALLOCA_H 1
 
 /* Define to 1 if you have the <bind/netdb.h> header file. */
@@ -217,6 +230,9 @@
 
 /* Define to 1 if system has working FIFOs. */
 #define HAVE_FIFOS 1
+
+/* Define to 1 if you have the `fpurge' function. */
+#define HAVE_FPURGE 1
 
 /* Define to 1 if you have the `fseeko' function. */
 #define HAVE_FSEEKO 1
@@ -452,14 +468,8 @@
 /* Define to 1 if you have the `nice' function. */
 #define HAVE_NICE 1
 
-/* Define to 1 if you have NIS. */
-/* #undef HAVE_NIS */
-
 /* Define to 1 if you have the `nis_list' function. */
 /* #undef HAVE_NIS_LIST */
-
-/* Define to 1 if you have NISPLUS. */
-/* #undef HAVE_NIS_PLUS */
 
 /* Define to 1 if you have the `nl_langinfo' function. */
 #define HAVE_NL_LANGINFO 1
@@ -502,6 +512,9 @@
 
 /* Define to 1 if you have the `posix_openpt' function. */
 #define HAVE_POSIX_OPENPT 1
+
+/* Define to 1 if the system supports `prctl' to change process name */
+/* #undef HAVE_PRCTL */
 
 /* Define to 1 if you have the `ptsname' function. */
 #define HAVE_PTSNAME 1
@@ -581,6 +594,9 @@
 /* Define to 1 if RLIMIT_RTPRIO is present (whether or not as a macro). */
 /* #undef HAVE_RLIMIT_RTPRIO */
 
+/* Define to 1 if RLIMIT_RTTIME is present (whether or not as a macro). */
+/* #undef HAVE_RLIMIT_RTTIME */
+
 /* Define to 1 if RLIMIT_SBSIZE is present (whether or not as a macro). */
 /* #undef HAVE_RLIMIT_SBSIZE */
 
@@ -592,6 +608,9 @@
 
 /* Define to 1 if RLIMIT_TCACHE is present (whether or not as a macro). */
 /* #undef HAVE_RLIMIT_TCACHE */
+
+/* Define to 1 if RLIMIT_UMTXP is present (whether or not as a macro). */
+/* #undef HAVE_RLIMIT_UMTXP */
 
 /* Define to 1 if RLIMIT_VMEM is present (whether or not as a macro). */
 /* #undef HAVE_RLIMIT_VMEM */
@@ -611,11 +630,17 @@
 /* Define to 1 if you have the `setcchar' function. */
 #define HAVE_SETCCHAR 1
 
+/* Define to 1 if you have the `setegid' function. */
+#define HAVE_SETEGID 1
+
 /* Define to 1 if you have the `setenv' function. */
 #define HAVE_SETENV 1
 
 /* Define to 1 if you have the `seteuid' function. */
 #define HAVE_SETEUID 1
+
+/* Define to 1 if you have the `setgid' function. */
+#define HAVE_SETGID 1
 
 /* Define to 1 if you have the `setlocale' function. */
 #define HAVE_SETLOCALE 1
@@ -628,6 +653,12 @@
 
 /* Define to 1 if the system supports `setproctitle' to change process name */
 /* #undef HAVE_SETPROCTITLE */
+
+/* Define to 1 if you have the `setregid' function. */
+#define HAVE_SETREGID 1
+
+/* Define to 1 if you have the `setresgid' function. */
+/* #undef HAVE_SETRESGID */
 
 /* Define to 1 if you have the `setresuid' function. */
 /* #undef HAVE_SETRESUID */
@@ -1121,7 +1152,9 @@
 /* Define to 1 if the `S_IS*' macros in <sys/stat.h> do not work properly. */
 /* #undef STAT_MACROS_BROKEN */
 
-/* Define to 1 if you have the ANSI C header files. */
+/* Define to 1 if all of the C90 standard headers exist (not just the ones
+   required in a freestanding environment). This macro is provided for
+   backward compatibility; new code need not use it. */
 #define STDC_HEADERS 1
 
 /* Define to 1 if you use SYS style signal handling (and can block signals).
@@ -1140,9 +1173,6 @@
 /* Define if sys/time.h and sys/select.h cannot be both included. */
 /* #undef TIME_H_SELECT_H_CONFLICTS */
 
-/* Define to 1 if you can safely include both <sys/time.h> and <time.h>. */
-#define TIME_WITH_SYS_TIME 1
-
 /* Define to 1 if all the kit for using /dev/ptmx for ptys is available. */
 #define USE_DEV_PTMX 1
 
@@ -1151,6 +1181,9 @@
 
 /* Define to 1 if h_errno is not defined by the system. */
 /* #undef USE_LOCAL_H_ERRNO */
+
+/* Define to 1 if lseek() can be used for SHIN. */
+#define USE_LSEEK 1
 
 /* Define to 1 if you want to allocate stack memory e.g. with `alloca'. */
 /* #undef USE_STACK_ALLOCATION */
@@ -1210,11 +1243,6 @@
 /* Define to the base type of the third argument of accept */
 #define ZSOCKLEN_T socklen_t
 
-/* Enable large inode numbers on Mac OS X 10.5.  */
-#ifndef _DARWIN_USE_64_BIT_INODE
-# define _DARWIN_USE_64_BIT_INODE 1
-#endif
-
 /* Number of bits in a file offset, on hosts where this is settable. */
 /* #undef _FILE_OFFSET_BITS */
 
@@ -1236,7 +1264,7 @@
 /* Define to `long int' if <sys/types.h> does not define. */
 /* #undef off_t */
 
-/* Define to `int' if <sys/types.h> does not define. */
+/* Define as a signed integer type capable of holding a process identifier. */
 /* #undef pid_t */
 
 /* Define to the type used in struct rlimit. */

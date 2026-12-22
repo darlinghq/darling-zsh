@@ -12,6 +12,7 @@ extern int gethostname _((char*name,size_t namelen));
 extern int gettimeofday _((struct timeval*tv,struct timezone*tz));
 #endif
 extern mod_import_function int zgettime _((struct timespec*ts));
+extern mod_import_function int zgettime_monotonic_if_available _((struct timespec*ts));
 #ifndef HAVE_DIFFTIME
 extern double difftime _((time_t t2,time_t t1));
 #endif
@@ -23,7 +24,7 @@ extern mod_import_function long zpathmax _((char*dir));
 extern mod_import_function long zopenmax _((void));
 #endif
 extern mod_import_function char*zgetdir _((struct dirsav*d));
-extern char*zgetcwd _((void));
+extern mod_import_function char*zgetcwd _((void));
 extern mod_import_function int zchdir _((char*dir));
 #ifdef ZSH_64_BIT_TYPE
 extern mod_import_function char*output64 _((zlong val));
