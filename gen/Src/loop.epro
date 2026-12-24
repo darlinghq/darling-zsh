@@ -4,7 +4,7 @@
 
 extern int loops;
 extern mod_import_variable int contflag;
-extern mod_import_variable int breaks;
+extern mod_import_variable volatile int breaks;
 extern int execfor _((Estate state,int do_exec));
 extern int execselect _((Estate state,UNUSED(int do_exec)));
 extern size_t selectlist _((LinkList l,size_t start));

@@ -1,7 +1,7 @@
 /** errnames.c                                 **/
 /** architecture-customized errnames.c for zsh **/
 
-#define ERRCOUNT	106
+#define ERRCOUNT	107
 
 #include "system.mdh"
 
@@ -113,5 +113,6 @@ const char *sys_errnames[ERRCOUNT+1] = {
 	"ENOTRECOVERABLE",
 	"EOWNERDEAD",
 	"EQFULL",
+	"ENOTCAPABLE",
 	NULL
 };

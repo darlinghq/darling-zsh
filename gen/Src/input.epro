@@ -3,10 +3,13 @@
 #define have_Src_input_globals
 
 extern int SHIN;
-extern FILE*bshin;
 extern int strin;
 extern mod_import_variable int inbufct;
 extern int inbufflags;
+extern void shinbufreset _((void));
+extern void shinbufalloc _((void));
+extern void shinbufsave _((void));
+extern void shinbufrestore _((void));
 extern mod_import_function char*shingetline _((void));
 extern int ingetc _((void));
 extern void inungetc _((int c));

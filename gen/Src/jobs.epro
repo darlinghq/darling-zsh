@@ -11,6 +11,8 @@ extern mod_import_variable int prevjob;
 extern mod_import_variable struct job*jobtab;
 extern mod_import_variable int jobtabsize;
 extern mod_import_variable int maxjob;
+extern mod_import_variable struct job*oldjobtab;
+extern mod_import_variable int oldmaxjob;
 #ifdef HAVE_GETRUSAGE
 #else
 #endif
@@ -33,6 +35,7 @@ extern int printjob _((Job jn,int lng,int synch));
 extern void addfilelist _((const char*name,int fd));
 extern void pipecleanfilelist _((LinkList filelist,int proc_subst_only));
 extern void deletefilelist _((LinkList file_list,int disowning));
+extern void cleanfilelists _((void));
 extern void freejob _((Job jn,int deleting));
 extern void deletejob _((Job jn,int disowning));
 extern void addproc _((pid_t pid,char*text,int aux,struct timeval*bgtime,int gleader,int list_pipe_job_used));
@@ -40,11 +43,13 @@ extern int havefiles _((void));
 extern int waitforpid _((pid_t pid,int wait_cmd));
 extern void waitjobs _((void));
 extern mod_import_function void clearjobtab _((int monitor));
+extern mod_import_function void clearoldjobtab _((void));
 extern int initjob _((void));
 extern void setjobpwd _((void));
 extern void spawnjob _((void));
 extern void shelltime _((void));
 extern void scanjobs _((void));
+extern mod_import_function void selectjobtab _((Job*jtabp,int*jmaxp));
 extern mod_import_function int getjob _((const char*s,const char*prog));
 extern void init_jobs _((char**argv,char**envp));
 extern int expandjobtab _((void));

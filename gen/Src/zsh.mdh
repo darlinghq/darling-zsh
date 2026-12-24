@@ -61,7 +61,7 @@
 # include "subst.epro"
 # include "text.epro"
 # include "utils.epro"
-# include "watch.epro"
+# include "openssh_bsd_setres_id.epro"
 # undef mod_import_variable
 # define mod_import_variable
 # undef mod_import_variable

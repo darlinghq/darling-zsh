@@ -5,6 +5,7 @@
 extern mod_import_variable const char*zpc_strings[ZPC_COUNT];
 extern mod_import_variable char zpc_disables[ZPC_COUNT];
 extern char zpc_special[ZPC_COUNT];
+extern mod_import_function void clear_shiftstate _((void));
 extern void patcompstart _((void));
 extern mod_import_function Patprog patcompile _((char*exp,int inflags,char**endexp));
 extern int patgetglobflags _((char**strp,long*assertp,int*ignore));

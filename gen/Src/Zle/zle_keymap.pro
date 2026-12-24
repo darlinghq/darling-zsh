@@ -1,6 +1,7 @@
 /* Generated automatically */
 static void createkeymapnamtab _((void));
 static KeymapName makekeymapnamnode _((Keymap keymap));
+static void emptykeymapnamtab _((HashTable ht));
 static void freekeymapnamnode _((HashNode hn));
 static HashTable newkeytab _((char*kmname));
 static Key makekeynode _((Thingy t,char*str));

@@ -103,6 +103,18 @@
   }
 #endif
 #ifdef DYNAMIC
+/* non-linked-in known module `zsh/watch' */
+  if (EMULATION(EMULATE_ZSH)) {
+    char *features[] = { 
+      "b:log",
+      "p:WATCH",
+      "p:watch",
+      NULL
+    }; 
+    autofeatures("zsh", "zsh/watch", features, 0, 1);
+  }
+#endif
+#ifdef DYNAMIC
 /* non-linked-in known module `zsh/zutil' */
   if (EMULATION(EMULATE_ZSH)) {
     char *features[] = { 

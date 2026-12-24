@@ -20,6 +20,6 @@ extern mod_import_function LinkList joinlists _((LinkList first,LinkList second)
 extern mod_import_function LinkNode linknodebydatum _((LinkList list,void*dat));
 extern mod_import_function LinkNode linknodebystring _((LinkList list,char*dat));
 extern mod_import_function char**hlinklist2array _((LinkList list,int copy));
-extern mod_import_function char**zlinklist2array _((LinkList list));
+extern mod_import_function char**zlinklist2array _((LinkList list,int copy));
 
 #endif /* !have_Src_linklist_globals */

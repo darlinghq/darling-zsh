@@ -13,6 +13,7 @@ static void arrhashsetfn _((Param pm,char**val,int flags));
 static void simple_arrayuniq _((char**x,int freeok));
 static void arrayuniq_freenode _((HashNode hn));
 static void arrayuniq _((char**x,int freeok));
+static void clear_mbstate _((void));
 static void setlang _((char*x));
 static void argzerosetfn _((UNUSED(Param pm),char*x));
 static char*argzerogetfn _((UNUSED(Param pm)));

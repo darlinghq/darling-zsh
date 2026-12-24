@@ -10,7 +10,6 @@ extern int outputradix;
 extern int outputunderscore;
 extern int isinf _((double x));
 extern int isnan _((double x));
-extern void op _((int what));
 extern mod_import_function mnumber matheval _((char*s));
 extern mod_import_function zlong mathevali _((char*s));
 extern zlong mathevalarg _((char*s,char**ss));

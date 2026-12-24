@@ -11,7 +11,7 @@ extern int keybuflen;
 extern mod_import_function Keymap newkeymap _((Keymap tocopy,char*kmname));
 extern void deletekeymap _((Keymap km));
 extern void scankeymap _((Keymap km,int sort,KeyScanFunc func,void*magic));
-extern Keymap openkeymap _((char*name));
+extern mod_import_function Keymap openkeymap _((char*name));
 extern mod_import_function int unlinkkeymap _((char*name,int ignm));
 extern mod_import_function int linkkeymap _((Keymap km,char*name,int imm));
 extern void refkeymap _((Keymap km));

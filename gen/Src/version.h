@@ -1,1 +1,1 @@
-#define ZSH_VERSION "5.7.1"
+#define ZSH_VERSION "5.9"

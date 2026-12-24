@@ -17,7 +17,6 @@ extern mod_import_function int putraw _((int c));
 extern mod_import_function int putshout _((int c));
 extern mod_import_function char*nicechar_sel _((int c,int quotable));
 extern mod_import_function char*nicechar _((int c));
-extern mod_import_function char*nicechar _((int c));
 extern mod_import_function int is_nicechar _((int c));
 #ifdef MULTIBYTE_SUPPORT
 extern mod_import_function void mb_charinit _((void));
@@ -29,7 +28,7 @@ extern mod_import_function int zwcwidth _((wint_t wc));
 extern char*pathprog _((char*prog,char**namep));
 extern char*findpwd _((char*s));
 extern int ispwd _((char*s));
-extern char*xsymlink _((char*s,int heap));
+extern mod_import_function char*xsymlink _((char*s,int heap));
 extern void print_if_link _((char*s,int all));
 extern void fprintdir _((char*s,FILE*f));
 extern char*substnamedir _((char*s));
@@ -45,7 +44,6 @@ extern mod_import_variable LinkList timedfns;
 extern mod_import_function void addtimedfn _((voidvoidfnptr_t func,time_t when));
 extern mod_import_function void deltimedfn _((voidvoidfnptr_t func));
 extern time_t lastmailcheck;
-extern time_t lastwatch;
 extern mod_import_function int callhookfunc _((char*name,LinkList lnklst,int arrayp,int*retval));
 extern void preprompt _((void));
 extern FILE*xtrerr;
@@ -84,6 +82,7 @@ extern mod_import_function int zstrtoul_underscore _((const char*s,zulong*retval
 extern mod_import_function int setblock_fd _((int turnonblocking,int fd,long*modep));
 extern int setblock_stdin _((void));
 extern mod_import_function int read_poll _((int fd,int*readchar,int polltty,zlong microseconds));
+extern long timespec_diff_us _((const struct timespec*t1,const struct timespec*t2));
 extern int zsleep _((long us));
 extern int zsleep_random _((long max_us,time_t end_time));
 extern int checkrmall _((char*s));
@@ -151,9 +150,11 @@ extern mod_import_function int mb_metacharlenconv _((const char*s,wint_t*wcp));
 extern mod_import_function int mb_metastrlenend _((char*ptr,int width,char*eptr));
 extern mod_import_function int mb_charlenconv_r _((const char*s,int slen,wint_t*wcp,mbstate_t*mbsp));
 extern mod_import_function int mb_charlenconv _((const char*s,int slen,wint_t*wcp));
-#else
+#else /* MULTIBYTE_SUPPORT */
 extern mod_import_function int metacharlenconv _((const char*x,int*c));
 extern mod_import_function int charlenconv _((const char*x,int len,int*c));
+extern mod_import_function size_t sb_niceformat _((const char*s,FILE*stream,char**outstrp,int flags));
+extern mod_import_function int is_sb_niceformat _((const char*s));
 #endif /* MULTIBYTE_SUPPORT */
 extern mod_import_function int zexpandtabs _((const char*s,int len,int width,int startpos,FILE*fout,int all));
 extern mod_import_function int hasspecial _((char const*s));

@@ -90,6 +90,8 @@ static const struct zcurses_namenumberpair keypad_names[] = {
     {"UNDO", KEY_UNDO},
     {"MOUSE", KEY_MOUSE},
     {"RESIZE", KEY_RESIZE},
+#ifdef KEY_EVENT
     {"EVENT", KEY_EVENT},
+#endif
     {NULL, 0}
 };

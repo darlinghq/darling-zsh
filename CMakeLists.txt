@@ -40,6 +40,7 @@ add_darling_executable(zsh
 	zsh/Src/math.c
 	zsh/Src/mem.c
 	zsh/Src/module.c
+	zsh/Src/openssh_bsd_setres_id.c
 	zsh/Src/options.c
 	zsh/Src/params.c
 	zsh/Src/parse.c
@@ -52,7 +53,6 @@ add_darling_executable(zsh
 	zsh/Src/subst.c
 	zsh/Src/text.c
 	zsh/Src/utils.c
-	zsh/Src/watch.c
 	zsh/Src/main.c
 )
 
@@ -213,6 +213,10 @@ add_zsh_module(terminfo SOURCES
 	zsh/Src/Modules/terminfo.c
 )
 
+add_zsh_module(watch SOURCES
+	zsh/Src/Modules/watch.c
+)
+
 add_zsh_module(zftp SOURCES
 	zsh/Src/Modules/zftp.c
 )
@@ -308,7 +312,7 @@ install(FILES
 	DESTINATION libexec/darling/usr/share/man/man1
 )
 
-set(ZSH_MODULE_DIR "libexec/darling/usr/lib/zsh/5.7.1/zsh")
+set(ZSH_MODULE_DIR "libexec/darling/usr/lib/zsh/5.9/zsh")
 
 install(
 	TARGETS
@@ -337,6 +341,7 @@ install(
 		zmod_system
 		zmod_termcap
 		zmod_terminfo
+		zmod_watch
 		zmod_zftp
 		zmod_zprof
 		zmod_zpty
@@ -372,7 +377,7 @@ install(
 
 install(
 	DIRECTORY zsh/Doc/help
-	DESTINATION libexec/darling/usr/share/zsh/5.7.1
+	DESTINATION libexec/darling/usr/share/zsh/5.9
 	PATTERN ".*" EXCLUDE
 )
 
@@ -387,11 +392,11 @@ foreach(LINE IN LISTS HELP_SYMLINKS)
 		string(REGEX REPLACE " " ";" LINE "${LINE}")
 		list(GET LINE 0 FROM)
 		list(GET LINE 1 TO)
-		InstallSymlink("${FROM}" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/share/zsh/5.7.1/help/${TO}")
+		InstallSymlink("${FROM}" "${CMAKE_INSTALL_PREFIX}/libexec/darling/usr/share/zsh/5.9/help/${TO}")
 	endif()
 endforeach()
 
-install(DIRECTORY DESTINATION "libexec/darling/usr/share/zsh/5.7.1/scripts")
+install(DIRECTORY DESTINATION "libexec/darling/usr/share/zsh/5.9/scripts")
 
 install(DIRECTORY "gen/install-this/" DESTINATION "libexec/darling")
 
